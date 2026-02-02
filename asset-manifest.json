@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/resume-creator/static/css/main.2769c32b.css",
+    "main.js": "/resume-creator/static/js/main.519b21f2.js",
+    "index.html": "/resume-creator/index.html",
+    "main.2769c32b.css.map": "/resume-creator/static/css/main.2769c32b.css.map",
+    "main.519b21f2.js.map": "/resume-creator/static/js/main.519b21f2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2769c32b.css",
+    "static/js/main.519b21f2.js"
+  ]
+}
